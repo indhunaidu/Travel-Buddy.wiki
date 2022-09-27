@@ -17,13 +17,17 @@ The Credits will be back to zero at the start of the month.
 - HTML
 - Google Cloud(Hosting/MySql) ?
 
-### Solution Design 
- 
-
-### Solution Design
 
 
-##High-level Context
+### Solution Design:
+![WhatsApp Image 2022-09-26 at 6 58 19 PM](https://user-images.githubusercontent.com/90115971/192402781-04713e3c-732c-466d-8ccc-ce4e3d6b92a4.jpeg)
+
+
+
+##High-level Context:
+![WhatsApp Image 2022-09-26 at 8 19 13 PM](https://user-images.githubusercontent.com/90115971/192403202-4d609115-238a-492c-8c1a-8f21f4de0d3a.jpeg)
+
+
 Any risks that have been identified by the team will be discussed with the team in its entirety. Each member can apply input on the issue and discuss a solution. Each risk is going to be monitored by the team and placed under a document sheet that would explain the priority of the risk.
 
 ##Non-functional requirements
