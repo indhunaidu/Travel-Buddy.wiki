@@ -11,10 +11,10 @@ Our mission is to guide newfound travelers to their destination at the most conv
 - Architect: Indhu Cimbali Suresh
 - Developers: Manassah Watkins, Indhu Cimbali Suresh, Yash Limbasiya, Pranav Zagade
 - DevOps lead:  Pranav Zagade
-- Test Lead:  Arpikumar Khandubhai Patel
-- UX Designer: Manassah Watkins, Indhu Cimbali Suresh, Yash Limbasiya, Pranav Zagade,  Arpikumar Khandubhai Patel
+- Test Lead:  Arpitkumar Khandubhai Patel
+- UX Designer: Manassah Watkins, Indhu Cimbali Suresh, Yash Limbasiya, Pranav Zagade,  Arpitkumar Khandubhai Patel
 - Risk Management: Pranav Zagade
-- Requirements Engineer: Arpikumar Khandubhai Patel
+- Requirements Engineer: Arpitkumar Khandubhai Patel
 ## Team Communications Plan
 Communication via WhatApps, Zoom, Google Meet, every Monday & Wednesday
 ### Working team meetings
