@@ -7,19 +7,16 @@ Milestone Chart
 
 Weeks | Topics Discussion | Milestones
 -- | -- | --
-Week 1 | Project Proposals and roles discuss on the team | Placed roles for each team member
-Week 2 | Initial requirements list and github team link | Github team link and project mission
-Week 3 | Discuss customer needs and issues of travel | Team and project requirements set
-Week 4 | Development stage on the first Sprint | Beginning of first Sprint 1
-Week 5 | Any issues regarding technical improvement on the project | Sprint 1 plan development
-Week 6 | Ending development of first Sprint and discussion on the second sprint | Project Status and last notes on Sprint 1
-Week 7 | Developmet of the second sprint starts | Start of Sprint 2 plan  development
-Week 8 | Stand-up meeting on the team status | Sprint 2 proposals and notes documented
-Week 9 | Testing demos of the second sprint | Testing demo on Sprint 2 and Project Status
-Week 10 | Start of the third sprint | Third Sprint plan development
-Week 11 | Third Sprint will end and discuss team status review | Sprint 3 testing status
-Week 12 | Final testing demos and last minute integrations | Finish with Sprint 3 and intergrations
-Week 13 | Presenatations | Final Presenations and team assessments
+Sprint One| Start/Continue development on the Frontend Web page
+Sprint Two| 
+Sprint Three| Testing demos for the project and add documentation
+Sprint Four | Finish development using the backend frameworks
+Sprint Five | 
+
+ Development of the second sprint starts | Start of Sprint 2 plan  development
+ Stand-up meeting on the team status | Sprint 2 proposals and notes documente
+ Start of the third sprint | Third Sprint plan development
+
 
 </b></div><!--EndFragment-->
 </body>
