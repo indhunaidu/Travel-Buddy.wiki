@@ -2,7 +2,7 @@
 ## Functional requirements:
 * User should be able to login and sign up.
 * User should be able to register as a driver.
-* User should be able book a ride
+* User should be able book a car ride.
 * User should be able to start a car share.
 * User should be able to see the spaces available in a car.
 * User should be able to use a card.
