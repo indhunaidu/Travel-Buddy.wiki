@@ -1,5 +1,5 @@
 # Initial Requirements
-## functional requirements:
+## Functional requirements:
 * User should be able to login and sign up.
 * User should be able to register as a driver.
 * User should be able book a ride
