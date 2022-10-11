@@ -1,4 +1,4 @@
-### Welcome to the Travel-Buddy wiki!
+# Welcome to the Travel-Buddy wiki!
 # **Project Charter**
 ## Project Overview
 Problems in traveling can be a hassle and the level of frustration can deter passengers from traveling. One of the major problems in travel is the ticketing system as well as the expenses. Travel Buddy is the solution to all the problems of travel. The mobile system is set in place to operate on-the go with your handheld phone. The great thing about travel buddy is that it is not limited to only one transportation. Travel Buddy can be use for taxis, uber, lyft, trains, and air flights. 
