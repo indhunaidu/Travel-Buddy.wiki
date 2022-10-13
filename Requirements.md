@@ -5,7 +5,7 @@
 * User should be able book a car ride.
 * User should be able to start a car share.
 * User should be able to see the spaces available in a car.
-* User should be able to use a card.
+* User should be able to use a credit card.
 
 ## Non functional requirements:
 * The site should be operational with 90% availability.
