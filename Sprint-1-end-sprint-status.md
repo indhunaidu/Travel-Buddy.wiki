@@ -29,11 +29,11 @@ Currently we were able to do the login page and sign up web pages using html and
 
 ## Individual Team Member Status:
 
-**Manassah**: I changed the milestones to the appropriate number of issues that we have currently. **Next week**: Planned to the template model for the payment page(backend)
+**Manassah**: Changed the milestones for next week. **Next week**: Planned to the template model for the payment page(backend)
 
-**Yash**: Worked to elicit the initial  functional and non functional requirements of the project. **Next week**: Going to work on the front end of the driver module feature
+**Yash**: Worked on the driver details page. **Next week**: Would be working on Front end of the user options page, which the user would see after signing in or signing up.
 
-**Arpit**: Worked on the login and signup page. **Next week**: Will be doing the pages which will work after login and signup
+**Arpit**: Worked on the sign in and login page. **Next week**: Next week will work on the DB part.
 
 **Indhu**: Worked on design of DataBase and how we can actually store the data with alternative ways, like other application. **Next week**: Planned to complete the database for the application.
 
