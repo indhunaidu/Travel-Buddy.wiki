@@ -22,7 +22,8 @@ The person who wants to Drive must fill in some additional information about the
 
 
 ##High-level Context:
-<img width="704" alt="Screen Shot 2022-10-18 at 8 44 34 PM" src="https://user-images.githubusercontent.com/82886165/196571509-18fd1184-e14e-4a7c-9bfb-585cf8fcc19f.png">
+
+<img width="700" alt="Screen Shot 2022-10-18 at 8 46 41 PM" src="https://user-images.githubusercontent.com/82886165/196571634-3784521f-b206-4899-9204-1a474cf69694.png">
 
 
 Any risks that have been identified by the team will be discussed with the team in its entirety. Each member can apply input on the issue and discuss a solution. Each risk is going to be monitored by the team and placed under a document sheet that would explain the priority of the risk.
