@@ -29,7 +29,7 @@ Currently we were able to do the login page and sign up web pages using html and
 
 ## Individual Team Member Status:
 
-**Manassah**: Changed the milestones for next week. **Next week**: Planned to the template model for the payment page(backend)
+**Manassah**: Changed the milestones for next week. **Next week**: Planned to help with the implementation of the database
 
 **Yash**: Worked on the driver details page. **Next week**: Would be working on Front end of the user options page, which the user would see after signing in or signing up.
 
