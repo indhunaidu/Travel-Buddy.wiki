@@ -1,6 +1,6 @@
 # Project Status Update:TRAVEL BUDDY
 
-## DATE: 10/11/2022
+## DATE: 10/18/2022
 
 ## | Status | Symbol | 
 | Completed | ✅ |
@@ -10,13 +10,13 @@
 ## Major Project Feature % completed to date
 | Feature | Status | Completion | Percentage |
 
-| CI/CD pipeline frontend | In Progress | 🔶 | 50% |
+| CI/CD pipeline frontend | In Progress | 🔶 | 60% |
 
-| Implementation of ci/cd pipeline | In Progress | 🔶 | 20% |
+| Implementation of ci/cd pipeline | In Progress | 🔶 | 30% |
 
-| Sign Up / Sign In | In Progress | 🔶 | 90% |
+| Sign Up / Sign In | In Progress | 🔶 | 100% |
 
-| Design of DataBase | In Progress | 🔶 | 15% |
+| Design of DataBase | In Progress | 🔶 | 25% |
 
 | Notify customer when car has arrived | In Progress | 🔶 | 15% |
 
@@ -35,7 +35,7 @@ Currently we were able to do the login page and sign up web pages using html and
 
 **Arpit**: Worked on the login and signup page. **Next week**: Will be doing the pages which will work after login and signup
 
-**Indhu**: Worked on milestones, and design of DataBase. **Next week**: Planned to complete the database for the application and work on the backend coding
+**Indhu**: Worked on design of DataBase and how we can actually store the data with alternative ways, like other application. **Next week**: Planned to complete the database for the application.
 
 **Pranav**: Contributed for the milestones and issues. **Next week**: Will work on the secondary webpages
 
