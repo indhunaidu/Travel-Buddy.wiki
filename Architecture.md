@@ -15,7 +15,9 @@ The person who wants to Drive must fill in some additional information about the
 
 
 ### Solution Design:
-![WhatsApp Image 2022-09-26 at 6 58 19 PM](https://user-images.githubusercontent.com/90115971/192402781-04713e3c-732c-466d-8ccc-ce4e3d6b92a4.jpeg)
+<img width="389" alt="Screen Shot 2022-10-18 at 8 08 43 PM" src="https://user-images.githubusercontent.com/82886165/196568151-6bfe75b8-f0fb-4078-825d-9832618dd898.png">
+
+
 
 
 
