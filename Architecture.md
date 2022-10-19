@@ -22,7 +22,8 @@ The person who wants to Drive must fill in some additional information about the
 
 
 ##High-level Context:
-<img width="662" alt="Screen Shot 2022-10-18 at 8 02 10 PM" src="https://user-images.githubusercontent.com/82886165/196571285-8d11a6f2-39b4-4343-8128-d872be9e99b1.png">
+<img width="704" alt="Screen Shot 2022-10-18 at 8 44 34 PM" src="https://user-images.githubusercontent.com/82886165/196571407-bd2fa60e-6e6c-4795-8a47-8c7a3cc26820.png">
+
 
 
 
