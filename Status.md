@@ -3,6 +3,7 @@
 ## Sprint 1 mid-sprint status
  [Sprint 1 mid-sprint status](https://github.com/indhunaidu/Travel-Buddy/wiki/Sprint-1-mid-sprint-status)
 ## Sprint 1 end-sprint status
+ [Sprint 1 end-sprint status](https://github.com/indhunaidu/Travel-Buddy/wiki/Sprint-1-end-sprint-status)
 # Sprint 2
 ## Sprint 2 mid-sprint status
 ## Sprint 2 end-sprint status
