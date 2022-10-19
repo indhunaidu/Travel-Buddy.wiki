@@ -14,7 +14,7 @@
 
 | Implementation of ci/cd pipeline | In Progress | 🔶 | 30% |
 
-| Sign Up / Sign In | In Progress | 🔶 | 100% |
+| Sign Up / Sign In | In Progress | ✅ | 100% |
 
 | Design of DataBase | In Progress | 🔶 | 25% |
 
@@ -43,6 +43,6 @@ Currently we were able to do the login page and sign up web pages using html and
 We developed an issues tab where we kept track of all our issues and subsequently we also made a milestone page for each sprint. In addition we add our new project template into github
 
 ## Team Project Decisions:
-No changes since last week
+Having a good discussion on the pros and cons of the steps we are taking to create a website and trying to understand the core concepts of that. 
 
 ## Other Comments:
