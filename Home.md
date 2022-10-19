@@ -1,9 +1,8 @@
 # Welcome to the Travel-Buddy wiki!
 # **Project Charter**
 ## Project Overview
-Problems in traveling can be a hassle and the level of frustration can deter passengers from traveling. One of the major problems in travel is the ticketing system as well as the expenses. Travel Buddy is the solution to all the problems of travel. The mobile system is set in place to operate on-the go with your handheld phone. The great thing about travel buddy is that it is not limited to only one transportation. Travel Buddy can be use for taxis, uber, lyft, trains, and air flights. 
-
-Our mission is to guide newfound travelers to their destination at the most convenient and lowest expense possible. Our system wants to match travelers on their travels based on their interest, location, and demographic data. With our databases Travel Buddy is effortless in the outcome and it's easy to use. With a click of a button, you can experience a diversity of tickets to purchase and which trips to take. Experience a whole new alternative way to commute whether it be for business purposes or vacation. 
+ In todays time travelling with Uber, Lyft, and any other service is more expensive for everyday use. Travel Buddy is the solution to this problem.
+This will help and a lot of people and international as well as local students who have to travel on daily basis. The basic idea of the project is to create a web application which will show the passengers the rides hosted by the driver from one point to the other in which they can join at a fixed price which will be much cheaper as compare to the taxi services and more convenient then bus, train and other services.
 ## Team Roles
 - Project Lead: Manassah Watkins 
 - Project Manager: Manassah Watkins 
