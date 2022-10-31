@@ -8,9 +8,9 @@ The person who wants to Drive must fill in some additional information about the
 ##Technology Stack 
 - React 
 - Java
-- JavaScript/TypeScript
+- JavaScript
 - HTML
-- Google Cloud(Hosting/MySql) ?
+- Flask
 
 
 
