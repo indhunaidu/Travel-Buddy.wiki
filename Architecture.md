@@ -6,7 +6,7 @@ First, there will be a signup page and then with the basic requirements, the use
 The person who wants to Drive must fill in some additional information about the car which includes the model number, no of capacity, also license plate number and Driver’s license.
 
 ##Technology Stack 
-- React 
+- Xampp
 - Java
 - JavaScript
 - HTML
