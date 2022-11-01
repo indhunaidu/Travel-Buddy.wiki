@@ -1,6 +1,6 @@
 # Project Status Update:TRAVEL BUDDY
 
-## DATE: 10/25/2022
+## DATE: 1/1/2022
 
 ## | Status | Symbol | 
 | Completed | ✅ |
