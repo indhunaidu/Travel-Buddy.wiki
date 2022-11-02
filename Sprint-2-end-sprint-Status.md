@@ -34,7 +34,7 @@ Currently, we were able to do the login page and sign-up web pages using HTML an
 
 **Yash**: Worked on website updates. **Next week**: Will work to establish an API connection between the Post a ride page
 
-**Arpit**: Worked on the design of the database **Next week**: Will work on the website tetsing.
+**Arpit**: Worked on the design of the database **Next week**: Will work on the website testing
 
 **Indhu**: Worked on the database connection. **Next week**: Will work  on post-a-ride page and establish connectivity on the back-end code
 
