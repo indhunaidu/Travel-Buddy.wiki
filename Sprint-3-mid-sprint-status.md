@@ -9,16 +9,17 @@
 | In Progress | 🔶 |
 | Pending | ⛔️ |
 
-**Major Project Feature % completed to date**
-
-| Feature | Status | Completion | Percentage |
+## Major Project Feature % completed to date
+| Feature| Completion | Percentage |
 |:--|:--|:-- |
-| CI/CD pipeline frontend | In Progress | 🔶 | 30% |
-| Implementation of ci/cd pipeline | In Progress | 🔶 | 40% |
-| Sign Up / Sign In | In Progress | ✅ | 100% |
-| Design of DataBase | In Progress | 🔶 | 90% |
-| Notify customer when car has arrived | In Progress | 🔶 | 25% |
-| Website creation of pages | In Progress | 🔶 | 95% |
+| CI/CD pipeline frontend | 🔶 | 30% |
+| Implementation of ci/cd pipeline| 🔶 | 40% |
+| Sign Up / Sign In | ✅ | 100% |
+| Design of DataBase | 🔶 | 90% |
+| Notify customer when car has arrived| 🔶 | 25% |
+| Website creation of pages | 🔶 | 95% |
+
+## Current Project Status Summary:   AMBER 
 
 ##Team Status Summary:
 Last Week we completed the database connectivity and this week we are working on the driver webpage
