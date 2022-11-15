@@ -1,5 +1,5 @@
-# Project {Travel Buddy} Status Update
-## {END} of Sprint 3
+# Project Travel Buddy Status Update
+## END of Sprint 3
 ## Date:  2022-11-15 
 ## Major Project Feature Summary:
 
@@ -21,45 +21,44 @@
 | Design of database | 🔶  | 95% |
 | Web pages creation | 🔶  | 90% |
 | Riders available for passenger |  🔶  | 95% |
+| Joining the Ride |  🔶  | 90% |
 
 
 
 
 ## Current Project Status Summary:   AMBER 
 
-The project is close to complete, only fixing bugs. Enhancement of the product detail gathering is completed. We will test everything on development and then we will deploy it in production and run the final test.
+The confirmation and list of the passengers who has joined the ride for the driver  is left to be resolved in the application.One more page will be created for the same. We will test everything on development and then we will deploy it in production and run the final test.
 
 ## Team Status Summary:
 The team has completed the task of passenger being able to register for the ride that is posted by the driver. The rides available data is being posted for the passenger.A checkbox and submit button is implemented to join the ride. Each passenger can reserve one seat per signup 
 
 ## Team Goals for the upcoming week: 
 - The team will be working on the driver's side ride confirmation page, where the driver could see the list of the passengers and details enrolled for the rides.
-- Writing unit tests.
+- Creating a Rides enrolled confirmation page.
 
 
 ## Individual Team Member Status:
 
-* **Arpit**: Worked on 
+* **Arpit**: Worked on fetching data from the post a ride page and posting it on the riders available for passenger page.
     
   **Next week:** Will be joining the page which should be displayed for the driver with the passenger name who has joined the rides.
 
-* **Manassah**: Bug solving and writing unit test.
+* **Pranav:** Worked on the passenger seat confirmation page along with driver details.
 
-  **Next week:** Continue Writing unit tests and Bug fixing.
+  **Next week:**Will be working on creating rides confirmation page which will be showed to the driver with the list of passengers.
 
-* **Yash**: Worked on the Enhancing the product detail gathering.
+* **Yash**: Created project status.Worked on passenger seat confirmation page.
 
-  **Next week:**  Continue Writing unit tests and deploy the Enhancing the product detail gathering endpoint on staging.
+  **Next week:**  Will be working on creating page which will be showed to the driver with the list of passengers.
 
-* **Pranav**: Manually testing the application.
+* **Manassah**: I was able to connect the web pages using xampp.
 
-  **Next week:** Resolve the issue that occurred on the pipeline. Then continue monitoring the pipelines and manual testing the 
-                 application.
+  **Next week:**  will work on database fixtures involving my connectivity
 
-* **Indhu**: Created project status reports. Conducted Status meetings with the team and ran the manual test on the 
-              features developed.
+* **Indhu**: 
 
-  **Next week:** Trail of usability testing of the system. Updating final report.
+  **Next week:** 
 
 ## Past week team activities:
 
