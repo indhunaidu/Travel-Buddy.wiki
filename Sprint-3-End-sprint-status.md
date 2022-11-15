@@ -46,7 +46,7 @@ The team has completed the task of passenger being able to register for the ride
 
 * **Pranav:** Worked on the passenger seat confirmation page along with driver details.
 
-  **Next week:**Will be working on creating rides confirmation page which will be showed to the driver with the list of passengers.
+  **Next week:** Will be working on creating rides confirmation page which will be showed to the driver with the list of passengers.
 
 * **Yash**: Created project status.Worked on passenger seat confirmation page.
 
