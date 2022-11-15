@@ -14,8 +14,8 @@
 
 | Feature | Status | Completion Percentage |
 |:--|:--|:-- |
-| Implementation of CI/CD pipeline Frontend | ✅ | 100%  |
-| Implementation of CI/CD pipeline Backend | ✅ | 100% |
+| Implementation of CI/CD pipeline Frontend |⛔️| 90%  |
+| Implementation of CI/CD pipeline Backend |⛔️| 90% |
 | Sign Up / Sign In | ✅ | 100% |
 | Edit/delete a item or set as used | ✅ | 100% |
 | notify the user when an item is about to expire | ✅ | 100% |
