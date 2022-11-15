@@ -44,7 +44,7 @@ The team has completed the task of passenger being able to register for the ride
     
   **Next week:** Will be joining the page which should be displayed for the driver with the passenger name who has joined the rides.
 
-* **Pranav:** Worked on the passenger seat confirmation page along with driver details.
+* **Pranav:** Working on html css pages for driver and passenger side.
 
   **Next week:** Will be working on creating rides confirmation page which will be showed to the driver with the list of passengers.
 
@@ -56,9 +56,9 @@ The team has completed the task of passenger being able to register for the ride
 
   **Next week:**  will work on database fixtures involving my connectivity
 
-* **Indhu**: 
-
-  **Next week:** 
+* **Indhu**: This week, worked on the code base for the rider page to enable and select the radio buttons on the page 
+  
+  **Next week:** Next week, will continue to integrate the the buttons with the join button to navigate to the next page.
 
 ## Past week team activities:
 
