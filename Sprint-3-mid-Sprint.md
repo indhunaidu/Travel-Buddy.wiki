@@ -1,42 +1,45 @@
-DATE: 11/8/2022
-| Status | Symbol |
-| Completed | ✅ | | In Progress | 🔶 | | Pending | ⛔️ |
+# Project {Travel Buddy} Status Update
+## {Mid} of Sprint 3
+## Date:  2022-11-8 
+## Major Project Feature Summary:
+
+| Status | Symbol | 
+|:--|:--|
+| Completed | ✅ |
+| In Progress | 🔶 |
+| Pending | ⛔️ |
 
 Major Project Feature % completed to date
 | Feature | Status | Completion | Percentage |
 
-| CI/CD pipeline frontend | In Progress | 🔶 | 65% |
-
+| CI/CD pipeline frontend | In Progress | 🔶 | 30% |
 | Implementation of ci/cd pipeline | In Progress | 🔶 | 40% |
-
 | Sign Up / Sign In | In Progress | ✅ | 100% |
-
 | Design of DataBase | In Progress | 🔶 | 90% |
-
 | Notify customer when car has arrived | In Progress | 🔶 | 25% |
-
 | Website creation of pages | In Progress | 🔶 | 95% |
 
 Team Status Summary:
-Last Week we completed the database as well as the connectivity apart from that we are working on the customer information for the ride webpage.
+Last Week we completed the database connectivity and this week we are working on the driver webpage
 
 Team Goals for the upcoming week:
-Write Unit tests as well as add features towards the existing web pages such as rides, post a ride
+Able to write testing scripts and complete the driver webpage
 Individual Team Member Status:
-Manassah: Complete the connectivity and establish the API Configuration and work on back-end data code. Next week: Will revise xampp and SQL configuration file
 
-Yash: work on extracting values from the driver's page and posting it on the rides page. Next week: adding customer data to the rides page
+Manassah: Connected the database and establish the API Configuration. Next week: Will implemented xampp and flask to his branch
 
-Arpit:  completed the connectivity of the database Next week: Will implemented features to the post a ride webpage
+Yash: Worked on extracting values from the driver's page and posting it on the rides page. Next week: Will update entries to the database
 
-Indhu: Complete the connectivity and establish the API Configuration Next week: adding customer data to the rides page
+Arpit:  Connected the database and establish the API Configuration Next week: Will conducted unit testing on the Driver module.
 
-Pranav: Work on the secondary pages. Next week: adding customer data to the rides page
+Indhu: Connected the database and establish the API Configuration Next week: Will implemented xampp and flask to her branch
+
+Pranav: Created a rides HTML page. Next week: Will create a driver HTML page 
 
 Past week team activities:
-We developed and manage to transfer data within the POST A Ride site. We are currently adding features to the rides pages 
+We managed to transfer data within the POST A Ride website. 
 
 Team Project Decisions:
-Having a good discussion on the pros and cons of the steps we are taking to create a website and trying to understand the core concepts of that.
+No changes since  last week
 
 Other Comments:
