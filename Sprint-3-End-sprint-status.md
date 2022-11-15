@@ -1,6 +1,6 @@
 # Project {Travel Buddy} Status Update
 ## {END} of Sprint 3
-## Date:  2022-11-DD 
+## Date:  2022-11-15 
 ## Major Project Feature Summary:
 
 | Status | Symbol | 
@@ -14,15 +14,16 @@
 
 | Feature | Status | Completion Percentage |
 |:--|:--|:-- |
-| Implementation of CI/CD pipeline Frontend |⛔️| 90%  |
-| Implementation of CI/CD pipeline Backend |⛔️| 90% |
+| Implementation of CI/CD pipeline Frontend |⛔️| 40%  |
+| Implementation of CI/CD pipeline Backend |⛔️| 40% |
 | Sign Up / Sign In | ✅ | 100% |
+| Driver Posting a ride | ✅ | 100% |
 | Design of database | 🔶  | 95% |
-| All web pages in frontend creation | 🔶  | 90% |
-| Scan barcode  | ✅ | 100% |
-| Add expired item to a list | ✅ | 100% |
-| Estimate the expiration date based on the product category type | ✅ | 100% |
-| ... | ✅ | 100% |
+| Web pages creation | 🔶  | 90% |
+| Rides available for driver  | 🔶 | 95% |
+| Riders available for passenger |  🔶  | 95% |
+
+
 
 
 ## Current Project Status Summary:   GREEN / AMBER / RED
