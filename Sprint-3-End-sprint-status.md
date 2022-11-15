@@ -1,3 +1,17 @@
+# Project {Travel Buddy} Status Update
+## {END} of Sprint 3
+## Date:  2022-11-DD 
+## Major Project Feature Summary:
+
+| Status | Symbol | 
+|:--|:--|
+| Completed | ✅ |
+| In Progress | 🔶 |
+| Pending | ⛔️ |
+
+
+**Major Project Feature % completed to date**
+
 | Feature | Status | Completion Percentage |
 |:--|:--|:-- |
 | Implementation of CI/CD pipeline Frontend | ✅ | 100%  |
