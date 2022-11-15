@@ -20,44 +20,43 @@
 | Driver Posting a ride | ✅ | 100% |
 | Design of database | 🔶  | 95% |
 | Web pages creation | 🔶  | 90% |
-| Rides available for driver  | 🔶 | 95% |
 | Riders available for passenger |  🔶  | 95% |
 
 
 
 
-## Current Project Status Summary:   GREEN / AMBER / RED
+## Current Project Status Summary:   AMBER 
 
 The project is close to complete, only fixing bugs. Enhancement of the product detail gathering is completed. We will test everything on development and then we will deploy it in production and run the final test.
 
 ## Team Status Summary:
-The team will continue with the development of the expense report feature, writing unit tests, and monitoring the CI/CD pipeline. Also, resolving any issues identified in the application.
+The team has completed the task of passenger being able to register for the ride that is posted by the driver. The rides available data is being posted for the passenger.A checkbox and submit button is implemented to join the ride. Each passenger can reserve one seat per signup 
 
 ## Team Goals for the upcoming week: 
-- Integration of expense report feature on the front end.
+- The team will be working on the driver's side ride confirmation page, where the driver could see the list of the passengers and details enrolled for the rides.
 - Writing unit tests.
 
 
 ## Individual Team Member Status:
 
-* **Alice**: Working on the expense report feature. Writing unit testing.
+* **Arpit**: Worked on 
     
-  **Next week:** Deploy the expense report and write automated testing.
+  **Next week:** Will be joining the page which should be displayed for the driver with the passenger name who has joined the rides.
 
-* **Bob**: Bug solving and writing unit test.
+* **Manassah**: Bug solving and writing unit test.
 
   **Next week:** Continue Writing unit tests and Bug fixing.
 
-* **Carlos**: Worked on the Enhancing the product detail gathering.
+* **Yash**: Worked on the Enhancing the product detail gathering.
 
   **Next week:**  Continue Writing unit tests and deploy the Enhancing the product detail gathering endpoint on staging.
 
-* **Divyesh**: Manually testing the application.
+* **Pranav**: Manually testing the application.
 
   **Next week:** Resolve the issue that occurred on the pipeline. Then continue monitoring the pipelines and manual testing the 
                  application.
 
-* **Emol**: Created project status reports. Conducted Status meetings with the team and ran the manual test on the 
+* **Indhu**: Created project status reports. Conducted Status meetings with the team and ran the manual test on the 
               features developed.
 
   **Next week:** Trail of usability testing of the system. Updating final report.
@@ -66,8 +65,7 @@ The team will continue with the development of the expense report feature, writi
 
 Description of activities in the past week and who was involved
 
-* Working group meeting (ALL) 04/15/2022
-* Pair programming & debugging (Bob & Carlos) 04/17/2022
+* Working group meeting (ALL) 011/14/2022
 
 ## Team Project Decisions:
 * No changes since last week
