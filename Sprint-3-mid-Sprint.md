@@ -9,7 +9,7 @@
 | In Progress | 🔶 |
 | Pending | ⛔️ |
 
-Major Project Feature % completed to date
+**Major Project Feature % completed to date**
 | Feature | Status | Completion | Percentage |
 
 | CI/CD pipeline frontend | In Progress | 🔶 | 30% |
