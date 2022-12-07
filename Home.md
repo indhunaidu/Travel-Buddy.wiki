@@ -2,7 +2,7 @@
 # **Project Charter**
 ## Project Overview
  In todays time travelling with Uber, Lyft, and any other service is more expensive for everyday use. Travel Buddy is the solution to this problem.
-This will help and a lot of people and international as well as local students who have to travel on daily basis. The basic idea of the project is to create a web application which will show the passengers the rides hosted by the driver from one point to the other in which they can join at a fixed price which will be much cheaper as compare to the taxi services and more convenient then bus, train and other services.
+This will help and a lot of people and international as well as local students who have to travel on daily basis. The basic idea of the project is to create a web application which will show the passengers the rides hosted by the driver from one point to the other. 
 ## Team Roles
 - Project Lead: Manassah Watkins 
 - Project Manager: Manassah Watkins 
