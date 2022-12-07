@@ -37,7 +37,7 @@ The team has completed the functionalities of all the web pages. The team has de
 
 * **Yash**: Worked on remaining webpage.Made the status report. Worked on presentation deck for the project.
 
-* **Manassah**: Worked on database fixtures.
+* **Manassah**: Completed the connection with xampp and review the database
 
 * **Indhu**: Completed the testing
 
